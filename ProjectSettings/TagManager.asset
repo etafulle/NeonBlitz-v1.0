@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Enemy
+  - Boundary
+  - EnemyBullet
+  - PlayerBullet
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Wall
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 1550933441
+    locked: 0
+  - name: Background 2
+    uniqueID: 61280027
+    locked: 0
+  - name: Background 3
+    uniqueID: 799277927
+    locked: 0
+  - name: Middle
+    uniqueID: 556042659
+    locked: 0
+  - name: skyscraper
+    uniqueID: 421214093
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Healthbar
+    uniqueID: 221824023
+    locked: 0
+  m_RenderingLayers:
+  - Default
